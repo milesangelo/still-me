@@ -1,4 +1,4 @@
-# as-if-im-writing
+# still-me
 
 Portable, open-source [Agent Skills](https://agentskills.io/) that learn your personal writing voice from any mix of sources and modalities, persist a distilled and redacted profile outside your git repositories, evolve it safely over time, and draft or rewrite messages as if you wrote them.
 
@@ -26,25 +26,25 @@ You are never locked into a single app or export format. `writing-voice-intake` 
 ### Via `skills` CLI
 
 ```bash
-npx skills@latest add milesangelo/as-if-im-writing
+npx skills@latest add milesangelo/still-me
 # Or install a single skill:
-npx skills@latest add milesangelo/as-if-im-writing --skill writing-voice-translate
+npx skills@latest add milesangelo/still-me --skill writing-voice-translate
 ```
 
 ### Manual Clone + Symlink
 
 ```bash
-git clone https://github.com/milesangelo/as-if-im-writing.git
+git clone https://github.com/milesangelo/still-me.git
 mkdir -p ~/.agents/skills
-ln -sfn "$PWD/as-if-im-writing/skills/writing-voice-intake" ~/.agents/skills/writing-voice-intake
-ln -sfn "$PWD/as-if-im-writing/skills/writing-voice-translate" ~/.agents/skills/writing-voice-translate
-ln -sfn "$PWD/as-if-im-writing/skills/writing-voice-update" ~/.agents/skills/writing-voice-update
+ln -sfn "$PWD/still-me/skills/writing-voice-intake" ~/.agents/skills/writing-voice-intake
+ln -sfn "$PWD/still-me/skills/writing-voice-translate" ~/.agents/skills/writing-voice-translate
+ln -sfn "$PWD/still-me/skills/writing-voice-update" ~/.agents/skills/writing-voice-update
 ```
 
 ## Quickstart
 
 1. **Try the synthetic example profile first (optional):**
-   Set `AIIW_PROFILE_DIR=./examples/sample-profile` and ask your agent:
+   Set `STILL_ME_PROFILE_DIR=./examples/sample-profile` and ask your agent:
    > "Use writing-voice-translate to rewrite this PR review comment in my voice: 'Please refactor this function because it is too long.'"
 2. **Run initial intake on your own writing:**
    > "Use writing-voice-intake to learn my writing voice from my recent GitHub PR comments and these pasted Slack messages."
@@ -59,11 +59,11 @@ ln -sfn "$PWD/as-if-im-writing/skills/writing-voice-update" ~/.agents/skills/wri
 
 Profiles are stored **outside** this repository and outside installed skill directories so updates never overwrite your voice. Resolution order:
 
-1. `AIIW_PROFILE_DIR` environment variable (if set and non-empty)
-2. `profile_dir` in `${XDG_CONFIG_HOME:-$HOME/.config}/as-if-im-writing/config.json`
-3. Default: `${XDG_CONFIG_HOME:-$HOME/.config}/as-if-im-writing/`
+1. `STILL_ME_PROFILE_DIR` environment variable (if set and non-empty)
+2. `profile_dir` in `${XDG_CONFIG_HOME:-$HOME/.config}/still-me/config.json`
+3. Default: `${XDG_CONFIG_HOME:-$HOME/.config}/still-me/`
 
-To sync across machines (e.g., personal Mac with iMessage <-> work machine with Teams), point `config.json` or `AIIW_PROFILE_DIR` at a private git repo, dotfiles folder, or Obsidian vault:
+To sync across machines (e.g., personal Mac with iMessage <-> work machine with Teams), point `config.json` or `STILL_ME_PROFILE_DIR` at a private git repo, dotfiles folder, or Obsidian vault:
 
 ```json
 {

@@ -6,11 +6,11 @@ This document defines where a user's personal voice profile lives and the exact 
 
 Resolve `<profile_dir>` in this exact order:
 
-1. **`AIIW_PROFILE_DIR` environment variable** — if set and non-empty, expand `~` and use it.
-2. **Pointer file `${XDG_CONFIG_HOME:-$HOME/.config}/as-if-im-writing/config.json`** — if present and contains a non-empty `"profile_dir"` string, expand `~`; if relative, resolve against `config.json`'s parent directory.
-3. **Default XDG directory** — `${XDG_CONFIG_HOME:-$HOME/.config}/as-if-im-writing/`.
+1. **`STILL_ME_PROFILE_DIR` environment variable** — if set and non-empty, expand `~` and use it.
+2. **Pointer file `${XDG_CONFIG_HOME:-$HOME/.config}/still-me/config.json`** — if present and contains a non-empty `"profile_dir"` string, expand `~`; if relative, resolve against `config.json`'s parent directory.
+3. **Default XDG directory** — `${XDG_CONFIG_HOME:-$HOME/.config}/still-me/`.
 
-Store real personal profiles outside cloned skill/public repositories (only inside a repo if the user explicitly points `AIIW_PROFILE_DIR` or `config.json` at their own private repository).
+Store real personal profiles outside cloned skill/public repositories (only inside a repo if the user explicitly points `STILL_ME_PROFILE_DIR` or `config.json` at their own private repository).
 
 ### Optional `config.json` Format
 

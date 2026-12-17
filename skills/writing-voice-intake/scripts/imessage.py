@@ -182,7 +182,7 @@ def open_chat_db(db_path: Path) -> Iterator[sqlite3.Connection]:
             conn.close()
         return
 
-    with tempfile.TemporaryDirectory(prefix="aiiw_imsg_") as tmpdir:
+    with tempfile.TemporaryDirectory(prefix="still_me_imsg_") as tmpdir:
         os.chmod(tmpdir, 0o700)
         tmp_db = Path(tmpdir) / expanded.name
         shutil.copy2(expanded, tmp_db)

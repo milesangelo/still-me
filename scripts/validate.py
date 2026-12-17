@@ -430,7 +430,7 @@ def validate_python_compile(root: Path, errors: list[str]) -> int:
         if base.is_dir():
             py_files.extend(sorted(base.rglob("*.py")))
 
-    with tempfile.TemporaryDirectory(prefix="aiiw_pyc_") as tmpdir:
+    with tempfile.TemporaryDirectory(prefix="still_me_pyc_") as tmpdir:
         tmp_path = Path(tmpdir)
         for idx, py_file in enumerate(py_files):
             try:
@@ -466,7 +466,7 @@ def validate_repo(root: Path) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Validate as-if-im-writing repository.")
+    parser = argparse.ArgumentParser(description="Validate still-me repository.")
     parser.add_argument(
         "--root",
         type=Path,

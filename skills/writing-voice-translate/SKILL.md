@@ -13,9 +13,9 @@ Rewrite existing text or draft a reply from rough notes in the user's personal v
 
 ## 1. Resolve & Load Profile Minimally
 
-Resolve `<profile_dir>` in order: `AIIW_PROFILE_DIR` -> `"profile_dir"` in `${XDG_CONFIG_HOME:-$HOME/.config}/as-if-im-writing/config.json` -> `${XDG_CONFIG_HOME:-$HOME/.config}/as-if-im-writing/` (read [references/profile-schema.md](references/profile-schema.md) only if schema details need clarification).
+Resolve `<profile_dir>` in order: `STILL_ME_PROFILE_DIR` -> `"profile_dir"` in `${XDG_CONFIG_HOME:-$HOME/.config}/still-me/config.json` -> `${XDG_CONFIG_HOME:-$HOME/.config}/still-me/` (read [references/profile-schema.md](references/profile-schema.md) only if schema details need clarification).
 
-- **If `<profile_dir>/manifest.json` or `base.md` is missing:** Stop, report the exact path checked, and offer to run `writing-voice-intake` first (or point `AIIW_PROFILE_DIR` / `config.json` at an existing profile). Produce no guessed rewrite.
+- **If `<profile_dir>/manifest.json` or `base.md` is missing:** Stop, report the exact path checked, and offer to run `writing-voice-intake` first (or point `STILL_ME_PROFILE_DIR` / `config.json` at an existing profile). Produce no guessed rewrite.
 - **Otherwise:** Read `<profile_dir>/manifest.json` and `<profile_dir>/base.md`.
 
 ## 2. Select One Register (Progressive Disclosure)

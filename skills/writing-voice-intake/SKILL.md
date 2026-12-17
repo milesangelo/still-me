@@ -51,7 +51,7 @@ Apply all checks in [references/privacy-and-hygiene.md](references/privacy-and-h
 
 ## 6. Habit Check & Pre-Save Calibration
 
-Verify all drafts satisfy [references/profile-schema.md](references/profile-schema.md) limits (`base.md <= 150` lines, each `registers/<slug>.md <= 120` lines, `store_raw_corpus: false`, and `<profile_dir>` outside public git repos unless explicitly overridden via `AIIW_PROFILE_DIR` or `config.json`). Then present a calibration preview covering:
+Verify all drafts satisfy [references/profile-schema.md](references/profile-schema.md) limits (`base.md <= 150` lines, each `registers/<slug>.md <= 120` lines, `store_raw_corpus: false`, and `<profile_dir>` outside public git repos unless explicitly overridden via `STILL_ME_PROFILE_DIR` or `config.json`). Then present a calibration preview covering:
 1. **Voice summary & registers:** Core traits, `confidence` level, proposed `registers/<slug>.md` list, `register_aliases`, and `default_intensity` (plus any preserved `[pinned]` rules or conflicts if merging).
 2. **Keep vs. drop quirks:** Observed quirks (e.g., lowercase starts, fragments, hedging, exclamation marks, swearing, typos) and a prompt asking which to **keep**, **drop**, or **pin** (`## Pinned Rules`).
 3. **Retained excerpts (if `allow_excerpts: true`):** Proposed scrubbed anchor excerpts with all placeholders applied (or confirm rules-only mode if `false`).

@@ -1,4 +1,4 @@
-# Contributing to `as-if-im-writing`
+# Contributing to `still-me`
 
 Thanks for contributing! This repository follows the [agentskills.io](https://agentskills.io/) open specification and keeps every skill self-contained and zero-dependency.
 
