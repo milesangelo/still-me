@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment & Secrets
+.env
+.env.*
+
+# Ephemeral staged sample exports
+*.jsonl
+staged/
+tmp/
+
+# Accidental local voice profiles
+as-if-im-writing-profile/
+.as-if-im-writing/

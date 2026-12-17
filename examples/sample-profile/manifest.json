@@ -1,0 +1,71 @@
+{
+  "schema_version": "1",
+  "owner_label": "alex-example-synthetic",
+  "created_at": "2026-12-01T10:00:00Z",
+  "updated_at": "2026-12-15T16:30:00Z",
+  "privacy": {
+    "allow_excerpts": true,
+    "store_raw_corpus": false
+  },
+  "preferences": {
+    "default_intensity": "match",
+    "keep_quirks": [
+      "lowercase openings in casual chat",
+      "em-dashes for quick asides"
+    ],
+    "drop_quirks": [
+      "accidental double spaces",
+      "overusing exclamation marks"
+    ]
+  },
+  "register_aliases": {
+    "imessage": "casual-chat",
+    "sms": "casual-chat",
+    "whatsapp": "casual-chat",
+    "signal": "casual-chat",
+    "slack": "work-chat",
+    "teams": "work-chat",
+    "discord": "work-chat",
+    "github-pr": "code-review",
+    "pr-review": "code-review",
+    "gitlab-mr": "code-review",
+    "gmail": "email",
+    "outlook": "email",
+    "confluence": "docs-comment",
+    "jira": "docs-comment",
+    "linear": "docs-comment",
+    "notion": "docs-comment"
+  },
+  "registers": [
+    "casual-chat",
+    "code-review"
+  ],
+  "sources": [
+    {
+      "id": "src-001",
+      "source": "synthetic-chat-fixture",
+      "modality": "written",
+      "ingested_at": "2026-12-01T10:00:00Z",
+      "date_range": {
+        "from": "2026-09-01T00:00:00Z",
+        "to": "2026-11-30T22:00:00Z"
+      },
+      "sample_count": 48,
+      "registers_updated": ["casual-chat"],
+      "watermark": "2026-11-30T22:00:00Z"
+    },
+    {
+      "id": "src-002",
+      "source": "synthetic-pr-fixture",
+      "modality": "written",
+      "ingested_at": "2026-12-15T16:30:00Z",
+      "date_range": {
+        "from": "2026-10-01T00:00:00Z",
+        "to": "2026-12-15T15:00:00Z"
+      },
+      "sample_count": 32,
+      "registers_updated": ["code-review"],
+      "watermark": "2026-12-15T15:00:00Z"
+    }
+  ]
+}
